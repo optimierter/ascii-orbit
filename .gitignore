@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+.git-credentials
+id_rsa*
+id_ed25519*

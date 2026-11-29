@@ -1,0 +1,10 @@
+{
+    "planet_color": "#FFFFFF",
+    "inner_ring_color": "#FFFFFF",
+    "outer_ring_color": "#FFFFFF",
+    "star_color": "#FFFFFF",
+    "shading": true,
+    "fps": 30,
+    "star_density": 0.012,
+    "star_seed": 42
+}
